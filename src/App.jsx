@@ -1,13 +1,19 @@
 // src/App.jsx
+import { useState } from 'react';
+
+function Button({ onClick, children }) {
+  return <button onClick={onClick}>{children}</button>;
+}
+
 function App() {
-  const items = ['Home', 'About', 'Contact','Portoflio', 'Services'];
+  const [count, setCount] = useState(0);
 
   return (
-    <ul>
-      {items.map((item) => (
-        <li key={item}>{item}</li>
-      ))}
-    </ul>
+    <div>
+      <p>Count: {count}</p>
+      <Button onClick={() => setCount(count + 1)}>Increment</Button>
+      <Button onClick={() => setCount(count - 1)}>Decrement</Button>
+    </div>
   );
 }
 
