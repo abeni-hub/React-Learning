@@ -1,12 +1,10 @@
 // src/App.jsx
-function Greeting() {
-  return <h1>Hello,I am start learning React</h1>;
-}
-
 function App() {
+  const name = 'Grok';
   return (
     <div>
-      <Greeting />
+      <h1>Hello, {name}!</h1>
+      <img src="https://via.placeholder.com/150" alt="Placeholder" className="image" />
     </div>
   );
 }
