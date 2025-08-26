@@ -1,13 +1,13 @@
 // src/App.jsx
-function Button(props) {
-  return <button style={{ backgroundColor: props.color }}>{props.text}</button>;
-}
+import { useState } from 'react';
 
 function App() {
+  const [count, setCount] = useState(0);
+
   return (
     <div>
-      <Button text="Click Me" color="blue" />
-      <Button text="Learn More" color="black" />
+      <h1>Count: {count}</h1>
+      <button onClick={() => setCount(count + 1)}>Increment</button>
     </div>
   );
 }
