@@ -1,10 +1,13 @@
 // src/App.jsx
+function Button(props) {
+  return <button style={{ backgroundColor: props.color }}>{props.text}</button>;
+}
+
 function App() {
-  const name = 'Grok';
   return (
     <div>
-      <h1>Hello, {name}!</h1>
-      <img src="https://via.placeholder.com/150" alt="Placeholder" className="image" />
+      <Button text="Click Me" color="blue" />
+      <Button text="Learn More" color="black" />
     </div>
   );
 }
